@@ -1,14 +1,23 @@
-# landing-page
+📌 Описание проекта
 
-This template should help get you started developing with Vue 3 in Vite.
+VueCraft — это лёгкое веб-приложение на Vue 3 + Vite с интеграцией GrapesJS. Оно превращает пустой Vue-проект в удобный drag-and-drop редактор, где можно собирать интерфейсы из блоков текста, изображений, видео, разделителей и интервалов прямо в браузере.
 
-## Recommended IDE Setup
+⸻
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+✨ Возможности
+	•	Современный стек: Vue 3 + Vite
+	•	Встроенный GrapesJS для визуального редактирования
+	•	Удобный drag-and-drop интерфейс
+	•	Базовые блоки: текст, видео, разделитель, интервал
+	•	Возможность добавлять свои компоненты
+	•	Простая и расширяемая структура проекта
 
-## Customize configuration
+⸻
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+🚀 Для кого
+	•	Разработчики, которые хотят быстро подключить GrapesJS к Vue
+	•	Дизайнеры и контент-менеджеры, которым нужен визуальный редактор
+	•	Для обучения и экспериментов с Vue + GrapesJS
 
 ## Project Setup
 
